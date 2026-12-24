@@ -38,7 +38,7 @@ Hệ thống hướng tới bài toán giám sát té ngã và cảnh báo sớm
 ## Cấu trúc tài liệu & mã nguồn (đề xuất)
 ```text
 .
-├── BaoCao_v3.docx.md        # Bản thảo báo cáo đồ án v3
+├── 4_Iot_65_Baocao.docx      # Báo cáo
 ├── firmware/                 # Mã nguồn ESP32 (PlatformIO / Arduino)
 ├── docs/                     # Sơ đồ mạch, ảnh chụp thực nghiệm, tài liệu tham khảo
 └── README.md
