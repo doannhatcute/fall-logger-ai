@@ -4,7 +4,7 @@ Báo cáo đồ án / bài tập lớn môn **Kết nối vạn vật và ứng 
 Giảng viên hướng dẫn: **ThS. Vũ Thành Vinh**.
 
 ## Thành viên nhóm
-- **Đoàn Xuân Nhật** (MSV: `2351270743`)
+- **Đoàn Xuân Nhật (Nhóm trưởng)** (MSV: `2351270743`)
 - **Chu Quang Nguyên** (MSV: `2351270740`)
 - **Nguyễn Quang Huy** (MSV: `2351270732`)
 
