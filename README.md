@@ -1,4 +1,4 @@
-# Hệ thống Đeo tay Phát hiện Té ngã & Cảnh báo Sớm cho Người cao tuổi (IoT)
+# Hệ thống đeo tay giám sát phát hiện té ngã & cảnh báo sớm cho người cao tuổi có tích hợp mô hình AI
 
 Báo cáo đồ án / bài tập lớn môn **Kết nối vạn vật và ứng dụng (IoT)** — Lớp **65ANM**, Trường Đại học Thủy Lợi.  
 Giảng viên hướng dẫn: **ThS. Vũ Thành Vinh**.
@@ -12,6 +12,7 @@ Giảng viên hướng dẫn: **ThS. Vũ Thành Vinh**.
 Hệ thống hướng tới bài toán giám sát té ngã và cảnh báo sớm cho người cao tuổi theo thời gian thực dưới dạng thiết bị đeo tay gọn nhẹ:
 - Thu thập gia tốc/con quay hồi chuyển để nhận diện trạng thái rơi tự do và va chạm.
 - Kết hợp cảm biến quang học/nhịp tim để kiểm tra trạng thái đeo/tháo thiết bị và hỗ trợ đánh giá bối cảnh.
+- Lưu trữ dữ liệu để huấn luyện mô hình AI
 - Hiển thị trạng thái trực tiếp trên màn hình OLED và phát cảnh báo âm thanh tại chỗ (buzzer).
 - Gửi dữ liệu/cảnh báo từ xa lên nền tảng IoT đám mây (Blynk IoT) để người thân theo dõi.
 
@@ -22,10 +23,11 @@ Hệ thống hướng tới bài toán giám sát té ngã và cảnh báo sớm
 - **Cảm biến sinh học / đeo tay:** Cảm biến nhịp tim/SpO2 (tích hợp logic kiểm tra đeo/tháo thiết bị).
 - **Hiển thị & cảnh báo:** Màn hình OLED SSD1306 (I2C, dùng `Adafruit GFX Library` và `Adafruit SSD1306`) + còi báo (active buzzer).
 - **Kết nối:** Wi-Fi (đồng bộ telemetry và cảnh báo với Blynk IoT).
+- Nền tảng huấn luyện mô hình Edge Impulse.
 
 ## Kiến trúc & luồng hoạt động
 1. **Thu thập dữ liệu:** Đọc gia tốc, vận tốc góc và tín hiệu cảm biến đeo tay theo chu kỳ.
-2. **Phát hiện sự kiện:** Phân tích ngưỡng rơi tự do/va chạm kết hợp kiểm tra trạng thái đeo để giảm báo động giả.
+2. **Phát hiện sự kiện:** Phân tích ngưỡng rơi tự do/va chạm kết hợp kiểm tra trên mô hình AI để giảm báo động giả.
 3. **Cảnh báo tại chỗ:** Cập nhật trạng thái lên OLED SSD1306 và kích hoạt buzzer khi có sự kiện bất thường.
 4. **Cảnh báo từ xa:** Đẩy trạng thái/sự kiện lên Blynk IoT để thông báo tới thiết bị di động.
 
