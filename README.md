@@ -18,7 +18,7 @@ Hệ thống hướng tới bài toán giám sát té ngã và cảnh báo sớm
 ## Phần cứng & lưu ý kỹ thuật
 - **Vi điều khiển:** ESP32.
 - **Cảm biến chuyển động:** MPU6500 (giao tiếp I2C, địa chỉ mặc định `0x68`).  
-  - *Lưu ý thực tế từ báo cáo v3:* Một số module/cấu hình trong quá trình thử nghiệm báo thanh ghi `WHO_AM_I = 0x70` và đã được hiệu chỉnh tương ứng trong cấu hình/thư viện của dự án.
+  - *Lưu ý thực tế:* Một số module/cấu hình trong quá trình thử nghiệm báo thanh ghi `WHO_AM_I = 0x70` và đã được hiệu chỉnh tương ứng trong cấu hình/thư viện của dự án.
 - **Cảm biến sinh học / đeo tay:** Cảm biến nhịp tim/SpO2 (tích hợp logic kiểm tra đeo/tháo thiết bị).
 - **Hiển thị & cảnh báo:** Màn hình OLED SSD1306 (I2C, dùng `Adafruit GFX Library` và `Adafruit SSD1306`) + còi báo (active buzzer).
 - **Kết nối:** Wi-Fi (đồng bộ telemetry và cảnh báo với Blynk IoT).
